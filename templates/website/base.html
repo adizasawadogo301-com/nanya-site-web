@@ -11,7 +11,9 @@
 <body>
 <header>
     <div class="wrap nav">
-        <a class="logo" href="{% url 'home' %}">NANYA</a>
+        <a class="logo" href="{% url 'home' %}" aria-label="Accueil NANYA">
+            <img src="{% static 'website/images/nanya-logo-navbar.jpeg' %}" alt="NANYA">
+        </a>
         <button id="toggle" type="button" aria-label="Ouvrir le menu">☰</button>
         <nav id="nav">
         </a>

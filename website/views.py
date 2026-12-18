@@ -36,26 +36,17 @@ def partners(request):
         {"name": "SUNU Bank", "logo": "website/images/partners/sunu-bank.png"},
         {"name": "GIZ", "logo": "website/images/partners/giz.png"},
         {"name": "STEEL CUBE", "logo": "website/images/partners/steel-cube.jpeg"},
-        {"name": "WAPAC", "logo":
-         None},
-        {"name": "MANUMETAL", "logo": 
-         None},
-        {"name": "Solo Tomate", "logo":
-         None},
-        {"name": "HYDRO LUB Sa", "logo":
-         None},
-        {"name": "MGTM (MEGA)", "logo":
-         None},
+        {"name": "WAPAC", "logo": "website/images/partners/wapac.png"},
+        {"name": "MANUMETAL", "logo": "website/images/partners/manufacture-mp.png"},
+        {"name": "Solo Tomate", "logo": "website/images/partners/sl-togo.png"},
+        {"name": "HYDRO LUB Sa", "logo": "website/images/partners/inno-lube.png"},
+        {"name": "MGTM (MEGA)", "logo": "website/images/partners/m2tm.png"},
         {"name": "A-Finances (Finance,Gestion & Stratégie)", "logo": "website/images/partners/a-finances.jpeg"},
-        {"name": "TOROMETAL", "logo": 
-         None},
-        {"name": "FLEXIMETAL", "logo": 
-         None},
-        {"name": "BIZO-HEALTH", "logo":
-         None},
+        {"name": "TOROMETAL", "logo": "website/images/partners/steel-guide.png"},
+        {"name": "FLEXIMETAL", "logo": "website/images/partners/pleximetal-bizo-health.png"},
+        {"name": "BIZO-HEALTH", "logo": "website/images/partners/pleximetal-bizo-health.png"},
         {"name": "LK", "logo": "website/images/partners/lk.png"},
-        {"name": "GS (Voyage)", "logo": 
-         None},
+        {"name": "GS (Voyage)", "logo": "website/images/partners/gs-plus.png"},
         {"name": "SOLIM (LOME-KARA-LOME)", "logo": "website/images/partners/solim.jpeg"},
     ]
     return render(request, "website/partners.html", {"partners": partners})
