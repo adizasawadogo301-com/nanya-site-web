@@ -32,14 +32,10 @@ def services(request):
 
 def partners(request):
     partners = [
-        {"name": "Sonacom", "logo":
-         None},
-        {"name": "SUNU Bank", "logo":
-         None},
-        {"name": "GIZ", "logo":
-         None},
-        {"name": "STEEL CUBE", "logo": 
-         None},
+        {"name": "Sonacom", "logo": "website/images/partners/sonacom.jpeg"},
+        {"name": "SUNU Bank", "logo": "website/images/partners/sunu-bank.png"},
+        {"name": "GIZ", "logo": "website/images/partners/giz.png"},
+        {"name": "STEEL CUBE", "logo": "website/images/partners/steel-cube.jpeg"},
         {"name": "WAPAC", "logo":
          None},
         {"name": "MANUMETAL", "logo": 
@@ -50,20 +46,17 @@ def partners(request):
          None},
         {"name": "MGTM (MEGA)", "logo":
          None},
-        {"name": "A-Finances (Finance,Gestion & Stratégie)", "logo": 
-         None},
+        {"name": "A-Finances (Finance,Gestion & Stratégie)", "logo": "website/images/partners/a-finances.jpeg"},
         {"name": "TOROMETAL", "logo": 
          None},
         {"name": "FLEXIMETAL", "logo": 
          None},
         {"name": "BIZO-HEALTH", "logo":
          None},
-        {"name": "LK", "logo":
-         None},
+        {"name": "LK", "logo": "website/images/partners/lk.png"},
         {"name": "GS (Voyage)", "logo": 
          None},
-        {"name": "SOLIM (LOME-KARA-LOME)", "logo":
-         None},
+        {"name": "SOLIM (LOME-KARA-LOME)", "logo": "website/images/partners/solim.jpeg"},
     ]
     return render(request, "website/partners.html", {"partners": partners})
 
