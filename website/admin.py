@@ -1,8 +1,7 @@
 from django.contrib import admin
 from .models import ContactMessage,ServiceRequest
 @admin.register(ContactMessage)
-class
-RequestAdmin(admin.ModelAdmin)
+class ContactAdmin(admin.ModelAdmin):
   list_display=("name","email","subject","created_at")
   search_fields=("name","email","subject")
 @admin.register(ServiceRequest)
