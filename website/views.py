@@ -60,12 +60,17 @@ def realizations(request):
 
 def contact(request):
     if request.method == "POST":
-        name =request.POST.get("name", "")
-        email =request.POST.get("email", "")
-        phone =request.POST.get("phone", "")
-        subject =request.POST.get("subject","")
-        message =request.POST.get("message","")
-        contact Message.objects.create(
+        name =
+        request.POST.get("name", " ")
+        email =
+        request.POST.get("email", " ")
+        phone =
+        request.POST.get("phone", " ")
+        subject =
+        request.POST.get("subject"," ")
+        message =
+        request.POST.get("message"," ")
+        ContactMessage.objects.create(
             name=name,
             email=email,
             phone=phone,
@@ -77,11 +82,11 @@ def contact(request):
             message=(
                 f"Nom :{name}\n"
                 f"E-mail :{email}
-                \n"
+    \n"
                 f"Téléphone :
                 {phone}\n"
                 f"Object :{subject}
-                \n\n"
+   \n\n"
                 
                 f"Message :
                 \n{message}"
@@ -91,6 +96,7 @@ def contact(request):
             fail_silently=False,
         )
         messages.success(request,"Votre message à bien été envoyé.")
+        return redirect("contact")
         return render(request, "website/contact.html")
                 
 
