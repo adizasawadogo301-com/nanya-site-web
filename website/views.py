@@ -66,8 +66,7 @@ def contact(request):
                 f"E-mail :{email}
     \n"
                 f"Téléphone :{phone}\n"
-                f"Object :{subject}
-   \n\n"
+                f"Object :{subject}\n\n"
                 
                 f"Message :{message}\n"
             ),
