@@ -3,35 +3,21 @@ from django.http import Http404
 from django.shortcuts import redirect, render
 from django.core.mail import send_mail
 from django.conf import settings
-
 from .data import DOMAINS, SERVICES
 from .models import ContactMessage, ServiceRequest
-
-
 def home(request):
     return render(request, "website/home.html", {"domains": DOMAINS})
-
-
 def about(request):
     return render(request, "website/about.html")
-
-
 def domains(request):
     return render(request, "website/domains.html", {"domains": DOMAINS})
-
-
 def domain_detail(request, slug):
     domain = next((item for item in DOMAINS if item["slug"] == slug), None)
     if domain is None:
         raise Http404
-
     return render(request, "website/domain.html", {"domain": domain})
-
-
 def services(request):
     return render(request, "website/services.html", {"services": SERVICES})
-
-
 def partners(request):
     partners = [
         {"name": "Sonacom", "logo": "website/images/partners/sonacom.jpeg"},
@@ -52,12 +38,8 @@ def partners(request):
         {"name": "SOLIM (LOME-KARA-LOME)", "logo": "website/images/partners/solim.jpeg"},
     ]
     return render(request, "website/partners.html", {"partners": partners})
-
-
 def realizations(request):
     return render(request, "website/realizations.html")
-
-
 def contact(request):
     if request.method == "POST":
         name =
@@ -83,13 +65,11 @@ def contact(request):
                 f"Nom :{name}\n"
                 f"E-mail :{email}
     \n"
-                f"Téléphone :
-                {phone}\n"
+                f"Téléphone :{phone}\n"
                 f"Object :{subject}
    \n\n"
                 
-                f"Message :
-                \n{message}"
+                f"Message :{message}\n"
             ),
      from_email-settings.DEFAULT_FROM_EMAIL,
             recipient_list=["adizasawadogo301@gmail.com"],
