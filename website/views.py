@@ -84,7 +84,7 @@ def service_request(request):
         messages.success(request, "Votre demande a bien été enregistrée.")
         return redirect("service_request")
 
-    return render(request, "website/request.html", {"domains": DOMAINS})
+     return render(request, "website/request.html", {"domains": DOMAINS})
 
 
 def location(request):
