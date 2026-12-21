@@ -72,7 +72,7 @@ def contact(request):
     return render(request, "website/contact.html")
                 
 def service_request(request):
-    if request.method == "POST":
+     if request.method == "POST":
         ServiceRequest.objects.create(
             name=request.POST.get("name", ""),
             organization=request.POST.get("organization", ""),
