@@ -71,7 +71,7 @@ def contact(request):
         return redirect("contact")
     return render(request, "website/contact.html")
                 
-    def service_request(request):
+def service_request(request):
     if request.method == "POST":
         ServiceRequest.objects.create(
             name=request.POST.get("name", ""),
