@@ -65,8 +65,7 @@ def contact(request):
             ),
      from_email-settings.DEFAULT_FROM_EMAIL,
             recipient_list=["adizasawadogo301@gmail.com"],
-            fail_silently=False,
-        )
+            fail_silently=False,    )
         messages.success(request,"Votre message à bien été envoyé.")
         return redirect("contact")
         return render(request, "website/contact.html")
