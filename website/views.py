@@ -69,11 +69,9 @@ def contact(request):
  )
         messages.success(request,"Votre message à bien été envoyé.")
         return redirect("contact")
-        
     return render(request, "website/contact.html")
                 
-
-def service_request(request):
+    def service_request(request):
     if request.method == "POST":
         ServiceRequest.objects.create(
             name=request.POST.get("name", ""),
