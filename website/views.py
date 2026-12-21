@@ -58,11 +58,9 @@ def contact(request):
             subject=f"Nouveau message NANYA :{subject}",
             message=(
                 f"Nom :{name}\n"
-                f"E-mail :{email}
-    \n"
+                f"E-mail :{email}  \n"
                 f"Téléphone :{phone}\n"
                 f"Object :{subject}\n\n"
-                
                 f"Message :{message}\n"
             ),
      from_email-settings.DEFAULT_FROM_EMAIL,
