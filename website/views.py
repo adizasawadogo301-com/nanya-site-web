@@ -42,16 +42,11 @@ def realizations(request):
     return render(request, "website/realizations.html")
 def contact(request):
     if request.method == "POST":
-        name =
-        request.POST.get("name", " ")
-        email =
-        request.POST.get("email", " ")
-        phone =
-        request.POST.get("phone", " ")
-        subject =
-        request.POST.get("subject"," ")
-        message =
-        request.POST.get("message"," ")
+        name = request.POST.get("name", " ")
+        email =request.POST.get("email", " ")
+        phone = request.POST.get("phone", " ")
+        subject =  request.POST.get("subject"," ")
+        message = request.POST.get("message"," ")
         ContactMessage.objects.create(
             name=name,
             email=email,
