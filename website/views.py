@@ -69,7 +69,8 @@ def contact(request):
  )
         messages.success(request,"Votre message à bien été envoyé.")
         return redirect("contact")
-        return render(request, "website/contact.html")
+        
+ return render(request, "website/contact.html")
                 
 
 def service_request(request):
