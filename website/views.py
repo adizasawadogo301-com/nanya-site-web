@@ -63,7 +63,7 @@ def contact(request):
                 f"Object :{subject}\n\n"
                 f"Message :{message}\n"
             ),
-     from_email-settings.DEFAULT_FROM_EMAIL,
+     from_email=settings.DEFAULT_FROM_EMAIL,
             recipient_list=["adizasawadogo301@gmail.com"],
             fail_silently=False,   
  )
