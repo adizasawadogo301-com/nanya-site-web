@@ -81,7 +81,7 @@ def service_request(request):
             service=request.POST.get("service", ""),
             message=request.POST.get("message", ""),
         )
-         send_mail(
+        send_mail(
              subject=f"Nouvelle demande NANYA :{demande,service}",
              message=(
                  f"Nom : {demande.name}\n"
