@@ -73,7 +73,7 @@ def contact(request):
                 
 def service_request(request):
      if request.method == "POST":
-       demande = ServiceRequest.objects.create(
+        demande = ServiceRequest.objects.create(
             name=request.POST.get("name", ""),
             organization=request.POST.get("organization", ""),
             email=request.POST.get("email", ""),
