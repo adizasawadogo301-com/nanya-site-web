@@ -81,8 +81,8 @@ def service_request(request):
             service=request.POST.get("service", ""),
             message=request.POST.get("message", ""),
         )
-     send_mail(
-             subject=f"Nouvelle demande NANYA :{demande,service}",
+        send_mail(
+             subject=f"Nouvelle demande NANYA :{demande.service}",
              message=(
                  f"Nom : {demande.name}\n"
                  f"Organization : {demande.organization}\n"
@@ -91,6 +91,9 @@ def service_request(request):
                  f"Service : {demande.service}\n\n"
                  f"Message : {demande.message}"
              ),
+             from_email=settings.DEFAULT_FROM_EMAIL,
+             recipient_list=["adizasawadogo301@gmail.com"],
+        )
         messages.success(request, "Votre demande a bien été enregistrée.")
         return redirect("service_request")
 
