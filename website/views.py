@@ -73,7 +73,7 @@ def contact(request):
                 
 def service_request(request):
      if request.method == "POST":
-        ServiceRequest.objects.create(
+       demande = ServiceRequest.objects.create(
             name=request.POST.get("name", ""),
             organization=request.POST.get("organization", ""),
             email=request.POST.get("email", ""),
@@ -81,6 +81,16 @@ def service_request(request):
             service=request.POST.get("service", ""),
             message=request.POST.get("message", ""),
         )
+         send_mail(
+             subject=f"Nouvelle demande NANYA :{demande,service}",
+             message=(
+                 f"Nom : {demande.name}\n"
+                 f"Organization : {demande.organization}\n"
+                 f"E-mail : {demande.email}\n"
+                 f"Téléphone : {demande.phone}\n"
+                 f"Service : {demande.service}\n\n"
+                 f"Message : {demande.message}"
+             ),
         messages.success(request, "Votre demande a bien été enregistrée.")
         return redirect("service_request")
 
